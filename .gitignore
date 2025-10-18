@@ -3,6 +3,9 @@
 # dependencies
 node_modules/
 
+Backend/.env
+Backend/node_modules
+
 # Expo
 .expo/
 dist/
