@@ -57,8 +57,10 @@ app.get("/api/todos", async (req, res) => {
 app.post("/api/todos", async (req, res) => {
   try {
     const { title } = req.body;
+    console.log("I am tile : ", title);
     if (!title) return res.status(400).json({ message: "Title is required" });
     const newTodo = await Todo.create({ title });
+    console.log(newTodo);
     res.status(201).json(newTodo);
   } catch (error) {
     res.status(500).json({ message: "Error creating todo" });
@@ -95,4 +97,6 @@ app.delete("/api/todos/:id", async (req, res) => {
 });
 
 // --- SERVER START ---
-app.listen(PORT, () => console.log(`🚀 Server running on port ${PORT}`));
+app.listen(PORT, "0.0.0.0", () =>
+  console.log(`🚀 Server running on http://0.0.0.0:${PORT}`)
+);

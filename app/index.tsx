@@ -1,14 +1,20 @@
+import Header from "@/components/Header";
+import TodoInput from "@/components/TodoInput";
 import { Link } from "expo-router";
 import React from "react";
 import { StyleSheet, Text, View } from "react-native";
 
 const About = () => {
   return (
-    <View style={styles.container}>
-      <Text style={styles.content}>This is the Index Screen</Text>
+    <>
+      <Header />
+      <TodoInput />
+      <View style={styles.container}>
+        <Text style={styles.content}>This is the Index Screen</Text>
 
-      <Link href={"/about"}>Go to About Page</Link>
-    </View>
+        <Link href={"/about"}>Go to About Page</Link>
+      </View>
+    </>
   );
 };
 

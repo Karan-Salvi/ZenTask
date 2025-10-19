@@ -1,6 +1,6 @@
 import { StyleSheet, Text, View } from "react-native";
 
-export default function Tab() {
+export default function Todo() {
   return (
     <View style={styles.container}>
       <Text>Tab Todo</Text>
